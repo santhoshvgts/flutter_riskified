@@ -5,3 +5,6 @@
 .pub/
 
 build/
+
+# fvm SDK link, points at a local machine path
+.fvm/flutter_sdk
